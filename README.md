@@ -75,3 +75,4 @@ Any interface running through the Avid Audio Engine, including USB 2.0 and Thund
 Avid, Pro Tools, and Avid Audio Engine are trademarks of Avid Technology, Inc. This page lists Windows build details for Avid Pro Tools Studio and is not an official Avid publication.
 
 <!-- m:fbe082bf7d -->
+
